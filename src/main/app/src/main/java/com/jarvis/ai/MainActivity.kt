@@ -31,7 +31,7 @@ class MainActivity : AppCompatActivity() {
         layout.setPadding(40, 100, 40, 40)
 
         val title = TextView(this)
-        title.text = "J.A.R.V.I.S"
+        title.text ="J.A.R.V.I.S AI TEST"
         title.textSize = 32f
 
         status = TextView(this)
