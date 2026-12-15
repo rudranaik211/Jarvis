@@ -1,10 +1,9 @@
-
-def geminiApiKey = System.getenv("GEMINI_API_KEY") ?: ""
-
 plugins {
     id 'com.android.application'
     id 'org.jetbrains.kotlin.android'
 }
+
+def geminiApiKey = System.getenv("GEMINI_API_KEY") ?: ""
 
 android {
     namespace 'com.jarvis.ai'
